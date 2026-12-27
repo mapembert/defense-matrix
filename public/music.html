@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Defense Matrix: music lab</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="lab.css">
+</head>
+<body class="lab">
+<div class="labHead">
+  <p>Each theme has its own song. The game picks a <b>mood</b>, and the change lands on the next bar.
+  Try them here, use the sound board above to fire tower sounds over the music, and edit any track live.
+  Type in a pattern and press Enter. When you like it, <b>Copy song</b> and paste it into the theme file.</p>
+</div>
+<div class="mtop">
+  <button id="play" class="big">&#9654; Play</button>
+  <div><div id="songName"></div><div id="moods" class="moods"></div><div id="moodTxt" class="dim"></div></div>
+  <label>Tempo <input id="tempo" type="range" min="70" max="180" step="1"> <span id="tempoV"></span></label>
+  <label>Music volume <input id="mvol" type="range" min="0" max="1" step="0.05"></label>
+  <span id="beat" class="dim"></span><span class="grow"></span>
+  <button id="reset" title="Throw away edits and reload the theme's song">Reset</button>
+  <button id="copy">Copy song</button>
+</div>
+<div class="mvis"><canvas id="scope" height="80"></canvas><canvas id="roll" height="190"></canvas></div>
+<div id="copyMsg" class="dim mpad"></div>
+<textarea id="dump" hidden spellcheck="false"></textarea>
+<div id="tracks"></div>
+<details class="mhelp">
+  <summary>Pattern cheat sheet</summary>
+  <table>
+    <tr><td><code>0 2 4 7</code></td><td>Steps share the bar equally. Numbers are scale degrees (0 = root, 7 = an octave up in a 7-note scale). Note names work too: <code>c4 eb3</code>.</td></tr>
+    <tr><td><code>[0 2]</code></td><td>Squeeze several steps into one step.</td></tr>
+    <tr><td><code>&lt;0 5 2 6&gt;</code></td><td>One per bar, in turn. Great for chord changes.</td></tr>
+    <tr><td><code>0, 4</code> or <code>[0,2,4]</code></td><td>Play together: a chord, or two layers.</td></tr>
+    <tr><td><code>x*4</code> &nbsp; <code>x/2</code></td><td>Repeat 4 times in its step / stretch over 2 bars.</td></tr>
+    <tr><td><code>x!3</code> &nbsp; <code>x@3</code></td><td>Copy the step 3 times / make the step 3 times as long.</td></tr>
+    <tr><td><code>~</code> &nbsp; <code>x?</code></td><td>A rest / plays only half the time.</td></tr>
+    <tr><td>add</td><td>Transposes the notes, in scale steps. Separate several with <code>|</code>. A comma stacks notes: <code>-7,-14</code> doubles the line one and two octaves down.</td></tr>
+  </table>
+  <p>Drums: <code id="drumList"></code><br>Instruments: <code id="instList"></code></p>
+  <p class="dim">Keys: Space plays or stops, 1 to 4 pick the mood. Full guide: docs/MUSIC.md.</p>
+</details>
+<script src="shared.js"></script>
+<script src="audio.js"></script>
+<script src="music.js"></script>
+<script src="art.js"></script>
+<script src="lab.js"></script>
+<script src="music-lab.js"></script>
+<script>
+document.getElementById('drumList').textContent = MUSIC.drums().join(' ');
+document.getElementById('instList').textContent = MUSIC.instruments().filter((x) => !MUSIC.drums().includes(x) || x === 'pulse').join(' ');
+</script>
+</body>
+</html>

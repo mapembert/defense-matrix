@@ -1,0 +1,19 @@
+{
+  "_doc": "The research tree (between games). Research is earned once per map: 1 per medal step (bronze, silver, gold) and 2 per map challenge. Reset is free. Effects are applied in sim.js by node id. Branch nodes repeat for every tower as <tower>.1 to <tower>.4.",
+  "earn": { "bronze": 1, "silver": 2, "gold": 3, "challenge": 2 },
+  "command": [
+    { "id": "log1",    "name": "Logistics I",      "cost": 1, "desc": "Start every game with +50 credits." },
+    { "id": "log2",    "name": "Logistics II",     "cost": 2, "desc": "Start with +100 credits instead.", "req": "log1" },
+    { "id": "early",   "name": "Early-call bonus", "cost": 1, "desc": "Calling a wave early pays 25% more." },
+    { "id": "drones",  "name": "Recovery drones",  "cost": 2, "desc": "Dropped cores float home 30% faster." },
+    { "id": "salvage", "name": "Salvage crews",    "cost": 2, "desc": "Selling during waves refunds 85% instead of 75%." },
+    { "id": "vet",     "name": "Veteran crews",    "cost": 2, "desc": "Towers rank up at 25, 75 and 200 kills: +5% damage per rank." },
+    { "id": "spot",    "name": "Spotters",         "cost": 1, "desc": "Every tower reaches 5% further." }
+  ],
+  "branch": [
+    { "name": "Field kit",      "cost": 1, "desc": "This tower costs 10% less to build." },
+    { "name": "Drill",          "cost": 1, "desc": "Its Level 2 and 3 upgrades cost 10% less." },
+    { "name": "Unlock Level 4", "cost": 2, "desc": "Its two Level 4 forks can be bought in game.", "key": true },
+    { "name": "Mastery",        "cost": 3, "desc": "Improves both of its Level 4 forks." }
+  ]
+}

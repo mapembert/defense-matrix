@@ -1,0 +1,9 @@
+{
+  "_doc": "Enemy stats. speed is tiles per second. carry = cores taken at once. cost/from feed the auto wave builder. See docs/CONTENT.md.",
+  "drone":    { "hp": 60,   "speed": 1.5, "armor": 0,  "bounty": 6,   "shape": "circle",  "size": 0.30, "cost": 4,   "from": 0 },
+  "skitter":  { "hp": 32,   "speed": 2.6, "armor": 0,  "bounty": 5,   "shape": "tri",     "size": 0.25, "cost": 3,   "from": 1 },
+  "brute":    { "hp": 300,  "speed": 0.9, "armor": 6,  "bounty": 18,  "shape": "square",  "size": 0.40, "cost": 14,  "from": 3 },
+  "warden":   { "hp": 140,  "speed": 1.2, "armor": 0,  "shield": 120, "bounty": 16, "shape": "hex", "size": 0.34, "cost": 12, "from": 5 },
+  "glider":   { "hp": 70,   "speed": 1.7, "armor": 0,  "fly": true,   "bounty": 9,  "shape": "diamond", "size": 0.30, "cost": 6, "from": 4 },
+  "colossus": { "hp": 2600, "speed": 0.6, "armor": 10, "carry": 2,    "bounty": 160, "boss": true, "shape": "hex", "size": 0.60, "cost": 0, "from": 99 }
+}

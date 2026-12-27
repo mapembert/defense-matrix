@@ -1,0 +1,14 @@
+{
+  "name": "defense-matrix",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Defense Matrix: a browser tower-defence maze game (data-driven, themeable)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tools/sims/smoke.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

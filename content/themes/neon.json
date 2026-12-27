@@ -1,0 +1,57 @@
+{
+  "name": "Neon Grid",
+  "title": "DEFENSE MATRIX",
+  "tagline": "Hold the vault. Build the maze.",
+  "words": { "core": "core", "cores": "cores", "credits": "credits", "wave": "wave", "vault": "vault" },
+  "palette": {
+    "bg": "#04060c", "floor": "#0b1322", "line": "#12223b", "path": "#080d18", "wall": "#18233b", "wallTop": "#263759",
+    "pad": "#14233c", "vault": "#38f2ff", "spawn": "#ff3b6b", "route": "#38f2ff", "air": "#c58bff", "text": "#d8ecff",
+    "accent": "#38f2ff", "bad": "#ff3b6b", "good": "#6bff9e", "credits": "#ffd23b", "core": "#7dfcff"
+  },
+  "towers": {
+    "pulse":  { "name": "Pulse Turret", "color": "#38f2ff" },
+    "arc":    { "name": "Arc Coil",     "color": "#b47dff" },
+    "stasis": { "name": "Stasis Field", "color": "#7dd3ff" },
+    "mortar": { "name": "Siege Mortar", "color": "#ffaa3b" },
+    "lance":  { "name": "Rail Lance",   "color": "#ff5ad1" },
+    "flak":   { "name": "Flak Battery", "color": "#c8ff5a" },
+    "flame":  { "name": "Flame Projector", "color": "#ff7a2a" },
+    "boost":  { "name": "Boost Relay", "color": "#ffe14a" },
+    "radar":  { "name": "Radar Mast", "color": "#b7f56a" },
+    "scatter": { "name": "Scatter Charge", "color": "#dfe6f5" }
+  },
+  "enemies": {
+    "drone":    { "name": "Drone",    "color": "#ff6b8e" },
+    "skitter":  { "name": "Skitter",  "color": "#ffb36b" },
+    "brute":    { "name": "Brute",    "color": "#d94f4f" },
+    "warden":   { "name": "Warden",   "color": "#e86bff" },
+    "glider":   { "name": "Glider",   "color": "#ffe36b" },
+    "colossus": { "name": "Colossus", "color": "#ff3b3b" }
+  },
+  "music": {
+    "name": "Overclock", "bpm": 140, "scale": "a:minor",
+    "moods": {
+      "calm":   ["pad", "sub", "bells"],
+      "wave":   ["kick", "ohat", "hat", "bass", "pad", "arp"],
+      "danger": ["kick", "ohat", "hat", "clap", "bass", "arp", "lead", "zap", "riser"],
+      "boss":   ["kick", "ohat", "hat", "clap", "roll", "bass", "lead", "acid", "zap", "riser"]
+    },
+    "tracks": {
+      "kick":  { "s": "kick!4", "pump": 0.45, "gain": 0.95, "rev": 0.05 },
+      "ohat":  { "s": "[~ ohat]*4", "gain": 0.5, "rev": 0.1 },
+      "hat":   { "s": "hat*16", "vel": "[0.35 0.6 0.9 0.6]*4", "gain": 0.35, "pan": "sine" },
+      "clap":  { "s": "~ clap ~ clap", "gain": 0.6, "rev": 0.3 },
+      "roll":  { "s": "<~ ~ ~ [~ ~ [snare snare] snare*4]>", "gain": 0.45, "rev": 0.2 },
+      "bass":  { "inst": "supersaw", "n": "[~ 0 0 0]*4", "add": ["<0 5 2 6>", "-7,-14"], "lpf": 0.45, "env": 1.5, "dec": 0.12, "sus": 0.5, "detune": 0.6, "gain": 0.55, "duck": true },
+      "sub":   { "inst": "sub", "n": "<0 5 2 6>", "add": ["-14"], "gain": 0.5, "duck": true },
+      "pad":   { "inst": "pad", "n": "<[0,2,4] [5,7,9] [2,4,6] [6,8,10]>", "lpf": 0.5, "gain": 0.55, "rev": 0.6, "duck": true },
+      "bells": { "inst": "bell", "n": "<[4 ~ ~ 2] [~ 7 ~ ~] [6 ~ 4 ~] [~ ~ 2 ~]>", "oct": 1, "gain": 0.35, "delay": 0.3, "rev": 0.7, "pan": "rand" },
+      "arp":   { "inst": "pluck", "n": "[0 2 4 7 4 2 4 9]*2", "add": ["<0 5 2 6>"], "oct": 1, "lpf": 0.55, "env": 2, "gain": 0.4, "delay": 0.35, "pan": "rand", "duck": true },
+      "lead":  { "inst": "supersaw", "n": "<[4@3 3 2@2 0@2] [2@3 4 5@2 4@2] [4@3 3 2@2 4@2] [7@4 6@2 4@2]>", "add": ["0,7"], "gate": [1.5, 23, 2], "lpf": 0.62, "env": 2, "gain": 0.42, "delay": 0.4, "rev": 0.25, "pan": "rand", "duck": true },
+      "acid":  { "inst": "acid", "n": "[0 0 7 0 3 0 10 0]*2", "add": ["<0 5 2 6>", "-7"], "lpf": [0.3, 0.6, 8], "q": 14, "gain": 0.4, "delay": 0.15, "duck": true },
+      "zap":   { "s": "pulse*16", "note": "a5", "fm": [0.5, 6, 16], "fmh": [1, 3.5, 12], "dec": 0.08, "gain": 0.3, "pan": "sine", "delay": 0.25, "duck": true },
+      "riser": { "s": "<~ ~ ~ riser>", "gain": 0.6, "rev": 0.4 }
+    }
+  },
+  "sprites": {}
+}

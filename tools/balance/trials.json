@@ -1,0 +1,39 @@
+{
+  "_doc": "Ideas being tried with the bots only. Nothing here is in the real game. Watch one with the Trial menu on /selfplay, or run: node tools/balance/run.js play --trial wall. patch is laid over the content: towers, enemies, maps, rules.",
+  "wall": {
+    "name": "Wall block (25)",
+    "names": {
+      "wall": "Wall Block"
+    },
+    "colors": {
+      "wall": "#8b97a8"
+    },
+    "patch": {
+      "towers": {
+        "wall": {
+          "cost": 25,
+          "kind": "wall",
+          "type": "none",
+          "dmg": 0,
+          "range": 0,
+          "rate": 0,
+          "ground": false,
+          "air": false,
+          "levels": [
+            {}
+          ]
+        }
+      }
+    }
+  },
+  "blind": {
+    "name": "Lance blind spot (2 tiles)",
+    "patch": {
+      "towers": {
+        "lance": {
+          "min": 2
+        }
+      }
+    }
+  }
+}

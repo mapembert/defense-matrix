@@ -1,0 +1,33 @@
+{
+  "name": "The Hedge Maze",
+  "desc": "A garden that is already a maze, but full of gaps. Every tower you plant closes one.",
+  "order": 13,
+  "credits": 650,
+  "cores": 20,
+  "interval": 27,
+  "look": {"wall": "hedge", "path": "dirt", "colors": {"floor": "#1f2a1a", "line": "#324427", "path": "#18200f", "wall": "#1f4a24", "wallTop": "#2f6b32", "pad": "#4b5d3a"}},
+  "twist": {"name": "Green fingers", "text": "New towers cost 10% less here.", "effect": {"cost": {"*": 0.9}}},
+  "challenges": [{"id": "nomortar", "name": "Win without building a {mortar}", "no": ["mortar"]}, {"id": "lvl2", "name": "Win with no tower above Level 2", "maxLvl": 2}],
+  "flight": [
+    {"in": [[7, 4], [14, 2], [21, 4.5], [14, 7], [20, 10]], "out": [[17, 5], [8, 2.5]]},
+    {"in": [[7, 10], [15, 12.5], [23, 11]], "out": [[17, 9.5], [8, 12]]}
+  ],
+  "tiles": [
+    "#############################",
+    "S...........................#",
+    "#...........................#",
+    "#..###.###o###.###o###.###..#",
+    "#...#.......#.......#.......#",
+    "#.......#.......#.......#...#",
+    "#..#o#.###o#####o#.###o###..#",
+    "#.........................CC#",
+    "#..#o#####o#####o#####o###..#",
+    "#.......#.......#.......#...#",
+    "#...#.......#.......#.......#",
+    "#..###.###o###.###.###o###..#",
+    "#...........................#",
+    "S...........................#",
+    "#############################"
+  ],
+  "auto": {"count": 20, "budget": 45, "growth": 24, "hpGrowth": 0.175, "boss": 10, "seed": 106, "mix": {"skitter": 2, "warden": 2}}
+}

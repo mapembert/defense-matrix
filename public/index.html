@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Defense Matrix</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="cv"></canvas>
+
+<div id="hud" class="hidden">
+  <div class="stat"><span id="lblCredits">credits</span><b id="hCredits">0</b></div>
+  <div class="stat" id="hIntBox" title="Unspent credits earn this when the next wave starts"><span>interest</span><b id="hInt"></b></div>
+  <div class="stat"><span id="lblCores">cores</span><b id="hCores">0</b></div>
+  <div class="stat"><span id="lblWave">wave</span><b id="hWave">0/0</b></div>
+  <div class="stat" id="hNextBox"><span>next in</span><b id="hNext">-</b></div>
+  <div id="hWaves" class="grow" aria-label="Coming waves"></div>
+  <button id="bNext" title="Start the next wave now (N). Early calls pay a bonus.">Start</button>
+  <button id="bSpeed" title="Game speed (F)">1x</button>
+  <button id="bPause" title="Pause (Space)">Pause</button>
+  <button id="bSound" title="Sound effects (M)">Sound</button>
+  <button id="bMusic" title="Music (B)">Music</button>
+  <button id="bFull" class="hidden" title="Full screen">Full</button>
+  <button id="bMenu" title="Save and quit to the menu">Menu</button>
+</div>
+
+<div id="mycards" class="hidden"></div>
+<div id="streak"></div>
+<div id="moment"></div>
+
+<div id="bar" class="hidden"></div>
+
+<div id="panel" class="hidden">
+  <div class="ptitle"><b id="pName"></b> <span id="pLvl"></span></div>
+  <div id="pStats"></div>
+  <div class="aims" id="pAims"></div>
+  <div id="pFork" class="hidden"></div>
+  <div class="prow"><button id="pUp">Upgrade</button><button id="pSell">Sell</button></div>
+</div>
+
+<div id="menu" class="overlay">
+  <div class="mbox">
+    <h1 id="mTitle">DEFENSE MATRIX</h1>
+    <div id="mTag" class="tag"></div>
+    <div class="mrow">
+      <label>Name <input id="mName" maxlength="16" autocomplete="off"></label>
+      <label>Theme <select id="mTheme"></select></label>
+    </div>
+    <div id="mFull" class="rrow hidden"></div>
+    <div id="mResume" class="hidden"><button id="bResume" class="big"></button></div>
+    <div id="mResearch" class="rrow"></div>
+    <h2>Choose a map</h2>
+    <div id="mMaps" class="cards"></div>
+    <h2>Leaderboard <select id="mBoardMap"></select></h2>
+    <div id="mBoard" class="board"></div>
+    <div class="foot"><span id="mStatus">Connecting…</span> · <a href="/test">test page</a></div>
+  </div>
+</div>
+
+<div id="end" class="overlay hidden">
+  <div class="mbox small">
+    <h1 id="eTitle"></h1>
+    <div id="eBody"></div>
+    <div id="eWhy"></div>
+    <div id="eBoard" class="board"></div>
+    <div class="prow"><button id="eKeep" class="big hidden" title="Endless: the waves keep coming, bigger and tougher each time">Continue</button><button id="eRetry" class="big">Play again</button><button id="eMenu" class="big">Menu</button></div>
+  </div>
+</div>
+
+<div id="hold" class="overlay hidden">
+  <div class="mbox" id="holdBox" role="dialog" aria-labelledby="holdTitle">
+    <h1 id="holdTitle"></h1>
+    <div id="holdText" class="tag"></div>
+    <div id="holdBody"></div>
+  </div>
+</div>
+
+<div id="pausebox" class="hidden">PAUSED<small>Space to resume</small></div>
+<div id="toast"></div>
+<div id="conn" class="hidden">Reconnecting…</div>
+
+<script src="shared.js"></script>
+<script src="audio.js"></script>
+<script src="music.js"></script>
+<script src="art.js"></script>
+<script src="client.js"></script>
+</body>
+</html>

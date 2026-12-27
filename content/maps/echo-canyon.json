@@ -1,0 +1,33 @@
+{
+  "name": "Echo Canyon",
+  "desc": "A long winding canyon with three rockslide gaps. Leave them open and the enemy cuts every corner.",
+  "order": 10,
+  "credits": 650,
+  "cores": 20,
+  "interval": 28,
+  "look": {"wall": "rock", "path": "dirt", "colors": {"floor": "#2b1c17", "line": "#49301f", "path": "#1e130f", "wall": "#5a3322", "wallTop": "#80492f", "pad": "#6b4a30"}},
+  "twist": {"name": "Echoes", "text": "{mortar} blasts are 20% wider here.", "effect": {"stat": [{"k": ["mortar"], "mult": {"splash": 1.2}}]}},
+  "challenges": [{"id": "noarc", "name": "Win without building an {arc}", "no": ["arc"]}, {"id": "lvl2", "name": "Win with no tower above Level 2", "maxLvl": 2}],
+  "flight": [
+    {"in": [[10, 3], [20, 5], [24, 9], [15, 9], [8, 11], [16, 13]], "out": [[22, 8], [12, 5.5]]}
+  ],
+  "tiles": [
+    "##############################",
+    "#...........................##",
+    "S.......#...........#........#",
+    "#............................#",
+    "###o####o###o##o##.###o#.....#",
+    "#####o#o###o##o###.##o##.....#",
+    "#............................#",
+    "#............#...............#",
+    "#...#................#.......#",
+    "#............................#",
+    "#.....#o##.##o##o###.###o#####",
+    "#.....##o#.###o##o##.####o####",
+    "#...........................C#",
+    "#...............#...........C#",
+    "##..........................C#",
+    "##############################"
+  ],
+  "auto": {"count": 20, "budget": 46, "growth": 24.5, "hpGrowth": 0.185, "boss": 10, "seed": 103}
+}

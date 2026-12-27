@@ -1,0 +1,34 @@
+{
+  "name": "The Nautilus",
+  "desc": "One long spiral into the heart of the shell. Whatever you build, they pass it more than once.",
+  "order": 11,
+  "credits": 450,
+  "cores": 20,
+  "interval": 28,
+  "look": {"wall": "shell", "path": "dirt", "colors": {"floor": "#2a1b2c", "line": "#4a2f4b", "path": "#1d1220", "wall": "#6b4256", "wallTop": "#a3697a", "pad": "#7c4f66"}},
+  "twist": {"name": "Mother of pearl", "text": "{arc} jumps to 1 more enemy here.", "effect": {"stat": [{"k": ["arc"], "add": {"chain": 1}}]}},
+  "challenges": [{"id": "nostasis", "name": "Win without building a {stasis}", "no": ["stasis"]}, {"id": "fifteen", "name": "Win with 15 towers or fewer standing at once", "maxTowers": 15}],
+  "flight": [
+    {"in": [[12, 2], [23, 3.5], [24, 12], [13, 14.5], [4, 11], [6, 5.5], [14, 5]], "out": [[14, 11.5], [5, 9]]}
+  ],
+  "tiles": [
+    "###########################",
+    "#.........................#",
+    "S.........................#",
+    "#..##o###o###o###o###o##..#",
+    "####...................#..#",
+    "#..#...................o..#",
+    "#.....###o###o###o###..#..#",
+    "#.....o...........C.#..#..#",
+    "#..####...........C.o..o..#",
+    "#..#..............C.#..#..#",
+    "#..o..###o###o###o###..#..#",
+    "#..#...................o..#",
+    "#..#...................#..#",
+    "#..##o###o###o###o###o##..#",
+    "#.........................#",
+    "#.........................#",
+    "###########################"
+  ],
+  "auto": {"count": 20, "budget": 50, "growth": 26, "hpGrowth": 0.45, "boss": 10, "seed": 104, "mix": {"drone": 3, "skitter": 2}}
+}

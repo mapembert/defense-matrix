@@ -1,0 +1,28 @@
+{
+  "name": "Switchback",
+  "desc": "A fixed zigzag road with ledges to build on. No maze: pick your spots.",
+  "order": 4,
+  "credits": 550,
+  "cores": 20,
+  "interval": 26,
+  "challenges": [{"id": "nolance", "name": "Win without building a {lance}", "no": ["lance"]}, {"id": "fifteen", "name": "Win with 15 towers or fewer standing at once", "maxTowers": 15}],
+  "flight": [
+    {"in": [[9, 1.5], [19, 2.5], [20, 6], [11, 5.5], [4, 7.5], [8, 11], [17, 8.5]], "out": [[20, 4.5], [12, 8], [5, 5.5]]}
+  ],
+  "tiles": [
+    "##########################",
+    "####oo####oo####oo########",
+    "S-----------------------##",
+    "###o###oo####o###oo###o-o#",
+    "######################o-##",
+    "###o###oo####o###oo###o-o#",
+    "##----------------------##",
+    "#o-o####o###oo####o###oo##",
+    "##-#######################",
+    "#o-o####o###oo####o###oo##",
+    "##---------------------CC#",
+    "####oo####oo####oo########",
+    "##########################"
+  ],
+  "auto": { "count": 20, "budget": 50, "growth": 24, "hpGrowth": 0.17, "boss": 10, "seed": 33 }
+}

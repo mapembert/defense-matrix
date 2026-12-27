@@ -1,0 +1,51 @@
+{
+  "name": "Iron Armada",
+  "title": "IRON ARMADA",
+  "tagline": "Hold the deck. Repel all boarders.",
+  "skin": "skin.js",
+  "words": { "core": "fuel cell", "cores": "fuel cells", "credits": "scrap", "wave": "boarding wave", "vault": "reactor" },
+  "palette": {
+    "bg": "#0b0e12", "floor": "#3a4048", "line": "#4a525c", "path": "#22262c", "wall": "#262b32", "wallTop": "#2a3038",
+    "pad": "#3a3f46", "vault": "#4ad8ff", "spawn": "#ff3a2a", "route": "#ff8a1e", "air": "#c9a2ff", "text": "#e4ecf4",
+    "accent": "#ff8a1e", "bad": "#ff3a2a", "good": "#7dff9a", "credits": "#f2b400", "core": "#4ad8ff"
+  },
+  "towers": {
+    "pulse":  { "name": "Rail Battery",   "color": "#4ad8ff" },
+    "arc":    { "name": "Arc Projector",  "color": "#9fe0ff" },
+    "stasis": { "name": "Gravity Clamp",  "color": "#b98cff" },
+    "mortar": { "name": "Torpedo Bay",    "color": "#ff8a1e" },
+    "lance":  { "name": "Spinal Lance",   "color": "#ff5ad1" },
+    "flak":   { "name": "Point Defense",  "color": "#c8ff5a" },
+    "flame":  { "name": "Plasma Torch", "color": "#ff7a2a" },
+    "boost":  { "name": "Command Uplink", "color": "#ffe14a" },
+    "radar":  { "name": "Sensor Array", "color": "#7dffb0" },
+    "scatter": { "name": "Depth Charger", "color": "#cfdbe6" }
+  },
+  "enemies": {
+    "drone":    { "name": "Boarding Pod",   "color": "#9aa6b2" },
+    "skitter":  { "name": "Hull Rat",       "color": "#ffcf6b" },
+    "brute":    { "name": "Siege Walker",   "color": "#7a8692" },
+    "warden":   { "name": "Bulwark Drone",  "color": "#9fd8ff" },
+    "glider":   { "name": "Strike Fighter", "color": "#ff8a1e" },
+    "colossus": { "name": "Dreadnought",    "color": "#ff3a2a" }
+  },
+  "music": {
+    "name": "Red Alert", "bpm": 132, "scale": "e:minor",
+    "moods": {
+      "calm":   ["hum", "bass"],
+      "wave":   ["kick", "hat", "bass", "hum"],
+      "danger": ["kick", "snare", "hat", "bass", "alarm"],
+      "boss":   ["kick", "snare", "hat", "bass", "alarm", "toms", "riser"]
+    },
+    "tracks": {
+      "kick":  { "s": "kick*4", "pump": 0.3, "gain": 0.9 },
+      "snare": { "s": "~ snare ~ snare", "gain": 0.5, "rev": 0.2 },
+      "hat":   { "s": "hat*8", "vel": "[0.4 1]*4", "gain": 0.3 },
+      "toms":  { "s": "~ ~ ~ [tom tom tom tom]", "note": "e2", "gain": 0.5, "rev": 0.2 },
+      "riser": { "s": "<~ ~ ~ riser>", "gain": 0.4 },
+      "bass":  { "inst": "acid", "n": "[0 0 7 0 0 4 0 6]", "add": ["<0 0 -2 3>", "-14"], "lpf": [0.25, 0.6, 4], "q": 8, "gain": 0.4, "duck": true },
+      "hum":   { "inst": "pad", "n": "<[0,4,7] [0,4,7] [-2,2,5] [3,7,10]>", "oct": -1, "lpf": 0.3, "gain": 0.3, "rev": 0.5 },
+      "alarm": { "inst": "saw", "n": "<[7@3 ~] [6@3 ~] [7@2 9 7] [10@3 ~]>", "lpf": 0.5, "gain": 0.2, "delay": 0.25, "rev": 0.3 }
+    }
+  }
+}

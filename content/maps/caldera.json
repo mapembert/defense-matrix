@@ -1,0 +1,36 @@
+{
+  "name": "The Caldera",
+  "desc": "The vault sits on an island in a ring of lava, with two causeways across and three gates to watch. The hardest place to hold.",
+  "order": 17,
+  "credits": 900,
+  "cores": 24,
+  "interval": 28,
+  "look": {"wall": "lava", "path": "dirt", "colors": {"floor": "#211a1d", "line": "#3b2c30", "path": "#150f11", "wall": "#2b0f0b", "wallTop": "#471810", "pad": "#4a3a3c"}},
+  "twist": {"name": "Furnace heat", "text": "Every gun fires 15% faster here, but new towers cost 10% more.", "effect": {"stat": [{"k": "*", "mult": {"rate": 1.15}}], "cost": {"*": 1.1}}},
+  "challenges": [{"id": "nostasis", "name": "Win without building a {stasis}", "no": ["stasis"]}, {"id": "lvl2", "name": "Win with no tower above Level 2", "maxLvl": 2}],
+  "flight": [
+    {"in": [[20, 2], [10, 3], [7, 8], [11, 11]], "out": [[19, 6], [24, 4]]},
+    {"in": [[5, 4], [13, 2.5], [21, 6], [19, 11], [14, 12]], "out": [[8, 11], [4, 12]]},
+    {"in": [[21, 14.5], [11, 14], [6, 10], [9, 5]], "out": [[20, 10], [24, 12]]}
+  ],
+  "tiles": [
+    "#############################",
+    "##..........................#",
+    "#............---............S",
+    "#..#......##o---o##.........#",
+    "#.......####.---.####....#..#",
+    "#......##o.........o##......#",
+    "#......##...........##......#",
+    "#......##...........##......#",
+    "S.....#o#....CCC....#o#.....#",
+    "#......##...........##......#",
+    "#......##...........##......#",
+    "#......##o.........o##......#",
+    "#.......####.---.####....#..#",
+    "#..#......##o---o##.........#",
+    "#............---............S",
+    "##..........................#",
+    "#############################"
+  ],
+  "auto": {"count": 25, "budget": 60, "growth": 37.5, "hpGrowth": 0.26, "boss": 10, "seed": 110}
+}

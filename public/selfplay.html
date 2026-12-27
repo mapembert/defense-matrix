@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Defense Matrix: self-play</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="lab.css">
+<link rel="stylesheet" href="selfplay.css">
+</head>
+<body class="lab">
+<div id="pick">
+  <div class="labHead"><p>Twelve scripted players, each with its own style, play the same map at the same time under the real rules. <b>Pick a map</b> to watch them.</p></div>
+  <div id="maps"></div>
+</div>
+<div id="match" class="hidden">
+  <div id="tools">
+    <button id="back">&larr; Maps</button><b id="mapName"></b>
+    <span class="seg" id="speeds"></span>
+    <button id="pause">Pause</button><button id="again">Replay</button><button id="next">Next match</button>
+    <label>Waves <select id="waves"></select></label>
+    <label>Matches <select id="count"></select></label>
+    <label><input type="checkbox" id="tour"> All maps</label>
+    <label id="diffBox">Difficulty <select id="diff"><option value="">Current</option><option value="p">Proposed</option></select></label>
+    <label>Trial <select id="trial"><option value="">None</option></select></label>
+    <span id="tally"></span>
+  </div>
+  <div id="wall"></div>
+  <div id="scores"></div>
+  <div id="legend"></div>
+</div>
+<div id="zoom" class="hidden">
+  <div class="zbar"><button id="zPrev" title="Previous player (left arrow)">&larr;</button><button id="zNext" title="Next player (right arrow)">&rarr;</button>
+    <b id="zName"></b><span id="zDesc"></span><span class="grow"></span><span id="zStat"></span><button id="zClose">Back to the wall</button></div>
+  <canvas id="zcv"></canvas>
+  <div id="zTowers"></div>
+</div>
+<script src="shared.js"></script>
+<script src="audio.js"></script>
+<script src="art.js"></script>
+<script src="lab.js"></script>
+<script src="selfplay.js"></script>
+</body>
+</html>

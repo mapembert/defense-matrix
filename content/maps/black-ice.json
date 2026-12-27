@@ -1,0 +1,33 @@
+{
+  "name": "Black Ice",
+  "desc": "A frozen lake. The thin ice in the middle won't hold a tower, so you can never wall it off.",
+  "order": 8,
+  "credits": 950,
+  "cores": 20,
+  "interval": 26,
+  "look": {"wall": "ice", "path": "ice", "colors": {"floor": "#12293b", "line": "#1e415a", "path": "#0a1a2b", "wall": "#2d5570", "wallTop": "#5f93ad", "pad": "#2a4f69"}},
+  "twist": {"name": "Bitter cold", "text": "{stasis} reaches 25% further here.", "effect": {"stat": [{"k": ["stasis"], "mult": {"range": 1.25}}]}},
+  "challenges": [{"id": "noflame", "name": "Win without building a {flame}", "no": ["flame"]}, {"id": "eighteen", "name": "Win with 18 towers or fewer standing at once", "maxTowers": 18}],
+  "flight": [
+    {"in": [[6, 2.5], [13, 2], [20, 4], [21, 9], [15, 10.5], [13, 7]], "out": [[17, 12], [8, 12.5]]},
+    {"in": [[6, 12.5], [14, 12.5], [21, 11]], "out": [[18, 2.5], [8, 2.5]]}
+  ],
+  "tiles": [
+    "############################",
+    "##........................##",
+    "#...##................#....#",
+    "#.........---o----.........#",
+    "S.......------------.......#",
+    "#......---o------o---......#",
+    "#.....----------------...C.#",
+    "#.....-------oo-------...C.#",
+    "#.....----------------...C.#",
+    "#......---o------o---......#",
+    "S.......------------.......#",
+    "#.........----o---.........#",
+    "#...#.................##...#",
+    "##........................##",
+    "############################"
+  ],
+  "auto": {"count": 20, "budget": 46, "growth": 24.5, "hpGrowth": 0.19, "boss": 10, "seed": 101, "mix": {"skitter": 4, "drone": 2, "brute": 0.5}}
+}

@@ -1,0 +1,23 @@
+{
+  "_doc": "What 'balanced' means. win = the share of scripted games won, averaged over all twelve strategies (2 of them play badly or cheaply on purpose, so about 0.7 means good players usually win). tech = the research the bots get: none, mid (21 points) or full.",
+  "maps": {
+    "first-light":  { "win": 0.90, "tech": "none" },
+    "twin-gates":   { "win": 0.75, "tech": "none" },
+    "long-haul":    { "win": 0.70, "tech": "none" },
+    "switchback":   { "win": 0.65, "tech": "none" },
+    "the-ring":     { "win": 0.60, "tech": "none" },
+    "through-road": { "win": 0.55, "tech": "none" },
+    "four-corners": { "win": 0.45, "tech": "none" },
+    "black-ice":     { "win": 0.75, "tech": "none" },
+    "foundry":       { "win": 0.70, "tech": "none" },
+    "echo-canyon":   { "win": 0.70, "tech": "none" },
+    "nautilus":      { "win": 0.75, "tech": "none" },
+    "harbour":       { "win": 0.65, "tech": "none" },
+    "hedge-maze":    { "win": 0.65, "tech": "none" },
+    "skyport":       { "win": 0.60, "tech": "none" },
+    "crossing":      { "win": 0.65, "tech": "none" },
+    "hourglass":     { "win": 0.60, "tech": "none" },
+    "caldera":       { "win": 0.45, "tech": "none" }
+  },
+  "default": { "win": 0.6, "tech": "none" }
+}

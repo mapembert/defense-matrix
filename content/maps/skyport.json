@@ -1,0 +1,33 @@
+{
+  "name": "Skyport",
+  "desc": "Landing pads above the clouds. Most of the raiders here never touch the ground.",
+  "order": 14,
+  "credits": 1200,
+  "cores": 22,
+  "interval": 28,
+  "look": {"wall": "cloud", "path": "metal", "colors": {"floor": "#262744", "line": "#3e4070", "path": "#1b1c36", "wall": "#352d5c", "wallTop": "#4f4480", "pad": "#4a4c86"}},
+  "twist": {"name": "Control tower", "text": "{radar} costs half as much here.", "effect": {"cost": {"radar": 0.5}}},
+  "challenges": [{"id": "nopulse", "name": "Win without building a {pulse}", "no": ["pulse"]}, {"id": "sixteen", "name": "Win with 16 towers or fewer standing at once", "maxTowers": 16}],
+  "flight": [
+    {"in": [[5, 3], [11, 2], [19, 3], [21, 8], [18, 12], [12, 11], [10, 7]], "out": [[10, 11.5], [4, 11]]},
+    {"in": [[24, 11.5], [18, 13], [10, 12], [8, 7], [11, 3], [17, 4]], "out": [[18.5, 3], [24, 3]]}
+  ],
+  "tiles": [
+    "#############################",
+    "###########.......###########",
+    "#######o#o#.......###########",
+    "###o#------...#...###o###o###",
+    "#####-###o#.......#o#########",
+    "#........##.......##........#",
+    "#........##.......##........#",
+    "S...#....##..CCC..##....#...S",
+    "#........##.......##........#",
+    "#........##.......##........#",
+    "#########o#.......#####-#####",
+    "###o###o###...#...------#o###",
+    "#########o#.......#o#o#######",
+    "###########.......###########",
+    "#############################"
+  ],
+  "auto": {"count": 20, "budget": 34, "growth": 13, "hpGrowth": 0.1, "boss": 10, "seed": 107, "air": 1.2, "mix": {"glider": 5, "brute": 0.7}}
+}

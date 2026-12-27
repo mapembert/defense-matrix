@@ -1,0 +1,7 @@
+data/
+logs/
+node_modules/
+*.log
+.env
+tools/sims/*.png
+tools/balance/out/

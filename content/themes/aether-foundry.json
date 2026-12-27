@@ -1,0 +1,51 @@
+{
+  "name": "Aether Foundry",
+  "title": "AETHER FOUNDRY",
+  "tagline": "Full steam ahead, and mind the voltage.",
+  "skin": "skin.js",
+  "words": { "core": "aether vial", "cores": "aether vials", "credits": "sovereigns", "wave": "raid", "vault": "foundry vault" },
+  "palette": {
+    "bg": "#14110e", "floor": "#463e36", "line": "#5a4a3a", "path": "#42301f", "wall": "#5a2c20", "wallTop": "#6a3424",
+    "pad": "#8a6a2a", "vault": "#7fe0c8", "spawn": "#d8603a", "route": "#c8a050", "air": "#c8a0ff", "text": "#f0e2c8",
+    "accent": "#7fe0c8", "bad": "#e8503a", "good": "#a8e86b", "credits": "#e8c070", "core": "#a0ffe8"
+  },
+  "towers": {
+    "pulse":  { "name": "Brass Repeater",   "color": "#e8c070" },
+    "arc":    { "name": "Tesla Coilgun",    "color": "#7fe0c8" },
+    "stasis": { "name": "Chrono Regulator", "color": "#a0ffe8" },
+    "mortar": { "name": "Boiler Mortar",    "color": "#ff9a4a" },
+    "lance":  { "name": "Brass Longgun",    "color": "#f4ead0" },
+    "flak":   { "name": "Pepperbox Battery", "color": "#d88a4a" },
+    "flame":  { "name": "Furnace Bellows", "color": "#ff6a2a" },
+    "boost":  { "name": "Aether Condenser", "color": "#c8f0ff" },
+    "radar":  { "name": "Spyglass Tower", "color": "#a8e86b" },
+    "scatter": { "name": "Powder Mill", "color": "#e9dcc0" }
+  },
+  "enemies": {
+    "drone":    { "name": "Dirigibot",           "color": "#b8704a" },
+    "skitter":  { "name": "Clockwork Scuttler",  "color": "#c8a050" },
+    "brute":    { "name": "Steam Juggernaut",    "color": "#8a4a2a" },
+    "warden":   { "name": "Bell Warden",         "color": "#e8c070" },
+    "glider":   { "name": "Ornithopter",         "color": "#d8c8a0" },
+    "colossus": { "name": "Iron Leviathan",      "color": "#ff7a2a" }
+  },
+  "music": {
+    "name": "Brass and Thunder", "bpm": 110, "scale": "f:major",
+    "moods": {
+      "calm":   ["bass", "squeeze"],
+      "wave":   ["kick", "shuffle", "bass", "squeeze"],
+      "danger": ["kick", "snare", "shuffle", "anvil", "bass", "squeeze"],
+      "boss":   ["kick", "snare", "shuffle", "anvil", "toms", "bass", "squeeze", "riser"]
+    },
+    "tracks": {
+      "kick":    { "s": "[kick ~ ~] [~ ~ kick] [kick ~ ~] ~", "gain": 0.8 },
+      "snare":   { "s": "~ snare ~ snare", "gain": 0.45, "rev": 0.2 },
+      "shuffle": { "s": "[hat ~ hat]*4", "gain": 0.3 },
+      "anvil":   { "s": "<~ ~ ~ [~ ~ rim rim]>", "gain": 0.5, "rev": 0.3 },
+      "toms":    { "s": "~ ~ ~ [tom tom tom]", "note": "f2", "gain": 0.5, "rev": 0.2 },
+      "riser":   { "s": "<~ ~ ~ riser>", "gain": 0.35 },
+      "bass":    { "inst": "bass", "n": "[0 ~ 4] [7 ~ 4] [0 ~ 4] [6 ~ 4]", "add": ["<0 3 4 0>", "-7"], "gain": 0.55 },
+      "squeeze": { "inst": "saw", "n": "<[4 ~ 5 4 ~ 2] [3 ~ 4 3 ~ 1] [4 ~ 6 7 ~ 4] [2 ~ 1 0 ~ ~]>", "oct": 1, "lpf": 0.4, "gain": 0.22, "rev": 0.3 }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "_doc": "Rules shared by every map. interest: each time a wave starts (from wave 2 on), unspent credits earn this rate, up to cap credits. A map can set its own \"interest\". rate 0 turns it off. circle: seconds an enemy circles an empty vault, hoping for a dropped core, before it leaves. coreGlow: a flyer carrying a core is exposed, as if a radar saw it.",
+  "interest": { "rate": 0.05, "cap": 100 },
+  "circle": 5,
+  "coreGlow": true
+}

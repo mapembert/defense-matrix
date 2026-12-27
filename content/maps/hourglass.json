@@ -1,0 +1,33 @@
+{
+  "name": "The Hourglass",
+  "desc": "Two great halls and one narrow neck. Everyone goes through it, and time is short.",
+  "order": 16,
+  "credits": 750,
+  "cores": 20,
+  "interval": 22,
+  "look": {"wall": "sand", "path": "dirt", "colors": {"floor": "#30281a", "line": "#4f422a", "path": "#231d12", "wall": "#6b5530", "wallTop": "#947642", "pad": "#7a6338"}},
+  "twist": {"name": "Shifting sands", "text": "Selling a tower pays back 95% here, so rebuild as often as you like.", "effect": {"rule": {"refund": 0.95}}},
+  "challenges": [{"id": "noflak", "name": "Win without building a {flak}", "no": ["flak"]}, {"id": "early6", "name": "Call 6 waves early and win", "early": 6}],
+  "flight": [
+    {"in": [[6, 2], [14, 7], [22, 11.5], [25, 8], [22, 5]], "out": [[22, 9], [25, 4]]},
+    {"in": [[6, 12], [14, 7.5], [22, 2.5], [25, 6], [22, 9]], "out": [[22, 5], [25, 10.5]]}
+  ],
+  "tiles": [
+    "#############################",
+    "#...#####################...#",
+    "#.....#################.....X",
+    "S.......##o#######o##.......#",
+    "#....#....#########....#....#",
+    "#...........o#o#o...........#",
+    "#...........................#",
+    "#......#...........CC..#....#",
+    "#...........................#",
+    "#...........o#o#o...........#",
+    "#....#....#########....#....#",
+    "S.......##o#######o##.......#",
+    "#.....#################.....X",
+    "#...#####################...#",
+    "#############################"
+  ],
+  "auto": {"count": 20, "budget": 46, "growth": 26, "hpGrowth": 0.2, "boss": 10, "seed": 109, "mix": {"skitter": 2, "warden": 1.5}}
+}

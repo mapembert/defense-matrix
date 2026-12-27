@@ -1,0 +1,33 @@
+{
+  "name": "The Crossing",
+  "desc": "One river, three bridges. Close the banks and choose which bridge they die on.",
+  "order": 15,
+  "credits": 800,
+  "cores": 20,
+  "interval": 26,
+  "look": {"wall": "water", "path": "planks", "colors": {"floor": "#22281a", "line": "#3b4529", "path": "#4b3a28", "wall": "#0d3348", "wallTop": "#175270", "pad": "#5a5a48"}},
+  "twist": {"name": "Open water", "text": "{pulse} reaches 15% further here.", "effect": {"stat": [{"k": ["pulse"], "mult": {"range": 1.15}}]}},
+  "challenges": [{"id": "nolance", "name": "Win without building a {lance}", "no": ["lance"]}, {"id": "twenty", "name": "Win with 20 towers or fewer standing at once", "maxTowers": 20}],
+  "flight": [
+    {"in": [[7, 2], [14.5, 5], [15, 10], [21, 12]], "out": [[21, 10], [14, 8.5], [8, 5]]},
+    {"in": [[7, 12.5], [14, 9.5], [16, 4.5], [22, 2]], "out": [[21, 4.5], [14, 6], [8, 9]]}
+  ],
+  "tiles": [
+    "##############################",
+    "#........#..##o###..#........#",
+    "#...........------...........#",
+    "S...........------...........#",
+    "#...........###o##...........#",
+    "#....##.....o#o##o.....##....#",
+    "#....##.....######.....o#...C#",
+    "#....oo.....------.....##...C#",
+    "#....##.....######.....o#...C#",
+    "#....##.....o#o##o.....##....#",
+    "#...........###o##...........#",
+    "S...........------...........#",
+    "#...........------...........#",
+    "#........#..###o##..#........#",
+    "##############################"
+  ],
+  "auto": {"count": 20, "budget": 41, "growth": 18.5, "hpGrowth": 0.147, "boss": 10, "seed": 108, "mix": {"drone": 2, "brute": 1.5}}
+}
